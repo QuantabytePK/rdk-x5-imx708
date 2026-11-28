@@ -86,15 +86,29 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:12p
 summary{font-weight:600;cursor:pointer}
 details p{color:var(--muted);margin:10px 0 0}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.92rem}
+.brand{display:inline-flex;align-items:center;gap:10px}
+.brand img{width:40px;height:40px;border-radius:10px;background:#fff}
+.madeby{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:4px}
+.madeby img{width:52px;height:52px;border-radius:12px;background:#fff;flex:none}
+.madeby .t{flex:1;min-width:200px;line-height:1.35}
+.madeby .t small{display:block;color:var(--muted);font-size:.85rem}
+.madeby .t strong{font-size:1.05rem}
+.madeby a.btn{padding:8px 14px;font-size:.92rem}
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav>
-  <a class="brand" href="https://quantabyte.org">QuantaByte</a>
+  <a class="brand" href="https://quantabyte.org"><img src="qb-logo.jpg" alt="QuantaByte logo" width="40" height="40">QuantaByte</a>
   <div class="links"><a href="#install">Install</a><a href="#author">Author</a><a href="https://github.com/QuantabytePK/rdk-x5-imx708">GitHub</a></div>
 </nav>
 
+<div class="madeby">
+  <img src="qb-logo.jpg" alt="QuantaByte" width="52" height="52">
+  <div class="t"><small>Made by</small><strong>QuantaByte Pvt Ltd</strong> · Malik Zohaib Mustafa</div>
+  <a class="btn" href="https://quantabyte.org">quantabyte.org</a>
+  <a class="btn" href="https://www.linkedin.com/company/quantabyte.org">LinkedIn</a>
+</div>
 <header class="hero">
   <span class="pill">OPEN SOURCE · GPL v2</span>
   <h1>RDK X5 IMX708 driver: the Raspberry Pi Camera Module 3 on the D-Robotics RDK X5</h1>
@@ -146,6 +160,8 @@ cd rdk-x5-imx708
   <details><summary>Can I use it with ROS 2?</summary><p>Stop any other camera node first: only one pipeline can own the CSI connector and the image processor. The README shows how to read frames from your own program.</p></details>
 </section>
 
+<section><h2>More for the RDK X5</h2>
+<div class="grid"><a class="card" style="text-decoration:none;color:inherit" href="https://quantabytepk.github.io/rdk-x5-wifi-watchdog/"><h3>rdk-x5-wifi-watchdog</h3><p>RDK X5 Wi-Fi keeps disconnecting? Automatic recovery from AIC8800 Wi-Fi hangs, no reboot.</p></a></div></section>
 <section id="author">
   <h2>Made by QuantaByte</h2>
   <div class="card">
