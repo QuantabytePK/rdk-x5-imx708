@@ -5,3 +5,6 @@ csi/imx708-csi
 *.o
 __pycache__/
 .DS_Store
+__pycache__/
+*.egg-info/
+build/
