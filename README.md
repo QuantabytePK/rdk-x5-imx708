@@ -69,6 +69,23 @@ python3 examples/imx708_cam.py --focus --save /tmp/shots # autofocus first
 `examples/imx708_cam.py` needs `numpy` and `opencv-python` (or the board's
 `python3-opencv`).
 
+## Python package
+
+The easiest way to use the camera from Python is the `rdk-imx708` package in [`python/`](python):
+
+```bash
+pip install "rdk-imx708[opencv] @ git+https://github.com/QuantabytePK/rdk-x5-imx708#subdirectory=python"
+```
+
+```python
+from rdk_imx708 import Camera
+with Camera() as cam:
+    cam.focus()
+    cam.save("photo.jpg")
+```
+
+It also installs a `rdk-imx708` command (`info`, `photo`, `lens`, `focus`). See [python/README.md](python/README.md).
+
 ## Use it from your program
 
 The service publishes two pictures to shared memory on every frame, with a

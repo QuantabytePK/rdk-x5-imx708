@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rdk-imx708"
+version = "0.1.0"
+description = "Raspberry Pi Camera Module 3 (IMX708) on the D-Robotics RDK X5 from Python: frames, photos and autofocus"
+readme = "README.md"
+license = {text = "GPL-2.0-only"}
+authors = [{name = "Malik Zohaib Mustafa, QuantaByte Private Limited", email = "ceo@quantabyte.org"}]
+requires-python = ">=3.8"
+dependencies = ["numpy"]
+keywords = ["rdk-x5", "imx708", "camera-module-3", "d-robotics", "raspberry-pi-camera", "autofocus"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: GNU General Public License v2 (GPLv2)",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: Multimedia :: Video :: Capture",
+]
+
+[project.optional-dependencies]
+opencv = ["opencv-python-headless"]
+
+[project.urls]
+Homepage = "https://quantabytepk.github.io/rdk-x5-imx708/"
+Source = "https://github.com/QuantabytePK/rdk-x5-imx708"
+
+[project.scripts]
+rdk-imx708 = "rdk_imx708.cli:main"
+
+[tool.setuptools]
+packages = ["rdk_imx708"]
