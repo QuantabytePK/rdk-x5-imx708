@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-2.0-only
+# Copyright (C) 2026 QuantaByte Private Limited
 """rdk_imx708: the Raspberry Pi Camera Module 3 on the D-Robotics RDK X5, from Python.
 
     from rdk_imx708 import Camera
